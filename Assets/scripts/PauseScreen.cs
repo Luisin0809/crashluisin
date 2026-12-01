@@ -6,6 +6,7 @@ public class PauseScreen : MonoBehaviour
     private Animator animator;
     [SerializeField]
     private string soundName;
+    private bool isActive = false;
  
     public void Show()
     {
@@ -16,6 +17,8 @@ public class PauseScreen : MonoBehaviour
  
     public void Hide()
     {
+        if (!isActive) return;
+        isActive = false;
         Resume();
         animator.Play("Hide");
     }
