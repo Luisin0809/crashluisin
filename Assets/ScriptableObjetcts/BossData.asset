@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76a086f212c14d94096228d8c2f749ca, type: 3}
+  m_Name: BossData
+  m_EditorClassIdentifier: Assembly-CSharp::BossData
+  attackPartickes: {fileID: 7320074311244946766, guid: 533fff23a422c4645b6e4b1f66fbe486, type: 3}
+  hitParticles: {fileID: 2561352582832558751, guid: 5fd5e11fd391f3843a82350d2c368327, type: 3}
+  deathParticles: {fileID: 3905278884290707236, guid: e40526db565551d4392d5ef2a14450e3, type: 3}
+  maxHealth: 1
+  attackRange: 1
+  damageRange: 15
+  moveSpeed: 5
+  appearSound: Appear
+  chaseSound: Chase
+  attackSound: huss
+  damageSound: slap
+  deathSound: outro
+  stunSound: huh

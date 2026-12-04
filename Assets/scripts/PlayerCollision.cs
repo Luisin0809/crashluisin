@@ -55,10 +55,9 @@ public class PlayerCollision : MonoBehaviour
                 }
             }
         }
-        else if (other.CompareTag("Bola"))
+        else if (other.CompareTag("Bullet"))
         {
-            if (invincibility.IsGhost) return;
-            onPlayerLose?.Invoke();
+            TryHitPlayer();
         }
         else if (other.CompareTag("Box"))
         {
@@ -108,6 +107,11 @@ public class PlayerCollision : MonoBehaviour
             }
         }
     }
+    public void TryHitPlayer()
+    {
+        if (invincibility.IsGhost) return;
+        onPlayerLose?.Invoke();
+    }
     private void OnControllerColliderHit(ControllerColliderHit hit)
     {
         if (hit.collider.CompareTag("Box"))
@@ -131,3 +135,4 @@ public class PlayerCollision : MonoBehaviour
         return hit.normal.y > 0.5f;
     }
 }
+ 

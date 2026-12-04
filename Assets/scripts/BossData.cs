@@ -1,0 +1,24 @@
+using UnityEngine;
+
+[CreateAssetMenu(fileName = "BossData", menuName = "Scriptable Objects/BossDsta")]
+public class BossData : ScriptableObject
+{
+    public GameObject attackPartickes;
+    public GameObject hitParticles;
+    public GameObject deathParticles;
+    public GameObject stunParticles;
+
+    public float maxHealth;
+    public float attackRange;
+    public float damageRange;
+    public float moveSpeed;
+    public float attackTime;
+    public float startime;
+    public float stunTime;
+    public string appearSound;
+    public string chaseSound;
+    public string attackSound;
+    public string damageSound;
+    public string deathSound;
+    public string stunSound;
+}
