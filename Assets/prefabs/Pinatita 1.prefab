@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 2711139563501510885}
   m_Layer: 0
   m_Name: Pinatita 1
-  m_TagString: Bola
+  m_TagString: Bullet
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

@@ -129,7 +129,7 @@ public class Boss : MonoBehaviour
         PoolManager.Instance.GetObject(bossData.deathParticles, transform.position);
         StopAllCoroutines();
         currentState = BossState.Dead;
-        characterAnimator.CrossFade("Die", 0.1f);
+        characterAnimator.CrossFade("Die", 0.9f);
         SoundManager.instance.Play(bossData.deathSound);
     }
 }

@@ -147,7 +147,7 @@ RectTransform:
   m_GameObject: {fileID: 212249737}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 3.0419, y: 10.80422, z: 3.0419}
+  m_LocalScale: {x: 3.1225102, y: 11.090532, z: 3.1225102}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1901769567}
@@ -155,7 +155,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 293, y: -355}
+  m_AnchoredPosition: {x: 260, y: -355}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &212249739
@@ -239,14 +239,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.01886791, g: 0.01886791, b: 0.01886791, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 58b6a381b90a962459dfe2689506cc3e, type: 3}
+  m_Sprite: {fileID: 21300000, guid: e20349249e912e64094c8d783ea634b9, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2149,14 +2149,14 @@ RectTransform:
   m_GameObject: {fileID: 1901769566}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1.6651748, y: 0.4688256, z: 1.6651748}
+  m_LocalScale: {x: 1.6221869, y: 0.45672247, z: 1.6221869}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 212249738}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -8.218567, y: 0.55532837}
+  m_AnchoredPosition: {x: 2.5620422, y: 0.5410156}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1901769568
@@ -2190,8 +2190,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294901949
-  m_fontColor: {r: 0.7416699, g: 0, b: 1, a: 1}
+    rgba: 4291555327
+  m_fontColor: {r: 1, g: 0.9366393, b: 0.7971698, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
